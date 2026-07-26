@@ -1,0 +1,30 @@
+rosbag2_bagfile_information:
+  compression_format: ''
+  compression_mode: ''
+  custom_data: null
+  duration:
+    nanoseconds: 9000000000
+  files:
+  - duration:
+      nanoseconds: 9000000000
+    message_count: 10
+    path: cubo_blando.db3
+    starting_time:
+      nanoseconds_since_epoch: 1700000000000000000
+  message_count: 10
+  relative_file_paths:
+  - cubo_blando.db3
+  ros_distro: rosbags
+  starting_time:
+    nanoseconds_since_epoch: 1700000000000000000
+  storage_identifier: sqlite3
+  topics_with_message_count:
+  - message_count: 10
+    topic_metadata:
+      name: /grasp_result
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: std_msgs/msg/Bool
+      type_description_hash: 
+        RIHS01_feb91e995ff9ebd09c0cb3d2aed18b11077585839fb5db80193b62d74528f6c9
+  version: 8
